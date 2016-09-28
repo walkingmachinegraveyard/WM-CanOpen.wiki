@@ -1,5 +1,5 @@
 ## Physic
-Le Pc est connecter a [Kvaser USBcan II HS/LS](Specification#Kvaser USBcan II)
+Le Pc est connecter a [Kvaser USBcan II HS/LS](Specification#kvaser-usbcan-ii-hsls)
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam consectetur iaculis lectus, et mollis sem lacinia at. Quisque tincidunt ac massa nec convallis. Ut at massa tempor turpis bibendum eleifend. Donec mollis ligula id eros bibendum congue. Nullam hendrerit efficitur interdum. Nam eget mi sem. Vivamus placerat ipsum vitae condimentum efficitur. Maecenas velit tortor, efficitur quis orci eu, ornare eleifend dui. Nulla vehicula, augue nec viverra semper, neque nisl cursus orci, ac blandit felis quam eu turpis. Pellentesque egestas fermentum lobortis. Morbi quis dolor tellus. Integer condimentum dolor at neque imperdiet, eget tempor mi aliquam. Donec lacinia, velit euismod porta fringilla, elit mauris sollicitudin enim, in rhoncus est magna in dolor. Aliquam non sem leo.
 
@@ -11,5 +11,4 @@ In fermentum diam ut consectetur efficitur. Proin eget gravida dui. Aenean eu in
 
 
 ## Part
-##### Kvaser USBcan II
 ##### [Kvaser USBcan II HS/LS](https://www.kvaser.com/product/kvaser-usb-hs-ii-hsls/)
