@@ -1,7 +1,7 @@
 ## [[Home]]
+* [[Specification]]
 
 ## CAN
-
 * [[General ]]
 * [[Quick help]]
 * [[Object Dictionary]]
