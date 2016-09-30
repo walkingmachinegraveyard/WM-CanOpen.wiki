@@ -14,7 +14,7 @@ voir:
 #CanOpen
 Voici la list des commandes qui peut lui etre adresser:
 ##MandatoryObjects
-* [0x1000](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1000)(Device type): [voir valeur info](DriveMoteur:-MDC1230#0x1000)
+* [0x1000](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1000)(Device type): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1000)
 
 
 
