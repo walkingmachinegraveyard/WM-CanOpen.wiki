@@ -24,3 +24,7 @@ Voici la list des commandes qui peut lui etre adresser:
 
 
 ###0x1000
+######Motor Controller
+|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|----------|--------|--------|---------|------------|
+|0x07|0x0007|||0x000F0191|
