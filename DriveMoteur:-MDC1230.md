@@ -22,7 +22,7 @@ Voici la list des commandes qui peut lui etre adresser:
 * [0x1008](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1008)(Manufacturer Device Name): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1008)
 * [0x1009](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1009)(Manufacturer Hardware Version): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1009)
 * [0x100A](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x100a)(Manufacturer Software Version): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x100a)
-
+* [0x1016](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1016)(Consumer Heartbeat Time): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1016)
 
 
 
@@ -55,6 +55,32 @@ Voici la list des commandes qui peut lui etre adresser:
 |ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
 |----------|--------|--------|---------|------------|
 |0x7|0x0009|||2|
+
+###0x1016
+######Consumer Heartbeat Time
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|5|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|0x1||4|
+######Consumer Heartbeat Time
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|||0|
+######Consumer Heartbeat Time
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0007|||0|
+######Consumer Heartbeat Time
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x03|0x7|0x0007|||0|
+######Consumer Heartbeat Time
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x04|0x7|0x0007|||0|
 
 ###0x1018
 ######Identity Object
