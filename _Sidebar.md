@@ -1,6 +1,6 @@
 ## [[Home]]
 * [[Specification]]
- * [[DriveMoteur: MDC123]]
+ * [[DriveMoteur: MDC1230]]
 
 ## CAN
 * [[General ]]
