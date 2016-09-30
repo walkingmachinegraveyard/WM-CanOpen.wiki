@@ -12,6 +12,6 @@ cd WM-CanOpen
 
 ## [Liste des taches en cours](https://github.com/WalkingMachine/WM-CanOpen/projects)
 
-- [x] Finish my changes
-- [ ] Push my commits to GitHub
-- [ ] Open a pull request
+- [ ] Create more wiki page
+- [ ] Program the MDC1230
+- [ ] Use the wiki page to see if the command is valid
