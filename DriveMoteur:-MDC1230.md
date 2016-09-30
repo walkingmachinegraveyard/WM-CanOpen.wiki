@@ -23,7 +23,7 @@ Voici la list des commandes qui peut lui etre adresser:
 * [0x1009](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1009)(Manufacturer Hardware Version): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1009)
 * [0x100A](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x100a)(Manufacturer Software Version): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x100a)
 * [0x1016](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1016)(Consumer Heartbeat Time): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1016)
-
+* [0x1017](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1017)(Producer Heartbeat Time): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1017)
 
 
 ###0x1000
@@ -81,6 +81,12 @@ Voici la list des commandes qui peut lui etre adresser:
 |Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
 |---------|----------|--------|--------|---------|------------|
 |0x04|0x7|0x0007|||0|
+
+###0x1017
+######Producer Heartbeat Time
+|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|----------|--------|--------|---------|------------|
+|0x7|0x0006|||100|
 
 ###0x1018
 ######Identity Object
