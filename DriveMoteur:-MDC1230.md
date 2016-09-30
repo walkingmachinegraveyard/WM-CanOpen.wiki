@@ -15,7 +15,8 @@ voir:
 Voici la list des commandes qui peut lui etre adresser:
 ##MandatoryObjects
 * [0x1000](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1000)(Device type): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1000)
-
+* [0x1001](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1001)(Error Register): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1001)
+* [0x1018](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1018)(Identity Object): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1018)
 
 
 
@@ -28,3 +29,17 @@ Voici la list des commandes qui peut lui etre adresser:
 |ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
 |----------|--------|--------|---------|------------|
 |0x07|0x0007|||0x000F0191|
+###0x1001
+######Error register
+|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|----------|--------|--------|---------|------------|
+|0x07|0x0005|||0|
+###0x1018
+######Identity Object
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|4|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005||3|
