@@ -21,7 +21,7 @@ Voici la list des commandes qui peut lui etre adresser:
 ##Optional Objects
 * [0x1008](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1008)(Manufacturer Device Name): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1008)
 * [0x1009](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1009)(Manufacturer Hardware Version): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1009)
-* [0x100A](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x100A)(Manufacturer Software Version): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x100A)
+* [0x100A](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x100a)(Manufacturer Software Version): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x100a)
 
 
 
