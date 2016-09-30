@@ -9,3 +9,18 @@
 
 voir: 
 [roboteq site](http://roboteq.com/index.php/roboteq-products-and-services/brushed-dc-motor-controllers/mdc-fdc-medium-power/mdc1230-detail#resources)
+
+
+#CanOpen
+Voici la list des commandes qui peut lui etre adresser:
+##MandatoryObjects
+* [0x1000](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1000)(Device type): [voir valeur info](DriveMoteur:-MDC1230#0x1000)
+
+
+
+
+
+
+
+
+#0x1000
