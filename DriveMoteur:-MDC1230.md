@@ -42,4 +42,16 @@ Voici la list des commandes qui peut lui etre adresser:
 ######Number of entries
 |Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
 |---------|----------|--------|--------|---------|------------|
-|0x00|0x7|0x0005||3|
+|0x00|0x7|0x0005|||3|
+######Vendor ID
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|||0|
+######Product code
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0007|||0xFFFFFFFF|
+######Revision number
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x03|0x7|0x0007|||0xFFFFFFFF|
