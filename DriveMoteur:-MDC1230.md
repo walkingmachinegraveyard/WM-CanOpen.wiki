@@ -17,9 +17,11 @@ Voici la list des commandes qui peut lui etre adresser:
 * [0x1000](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1000)(Device type): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1000)
 * [0x1001](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1001)(Error Register): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1001)
 * [0x1018](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1018)(Identity Object): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1018)
-##Optional Objects
-* [0x1008](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1008)(Identity Object): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1008)
 
+##Optional Objects
+* [0x1008](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1008)(Manufacturer Device Name): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1008)
+* [0x1009](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1009)(Manufacturer Hardware Version): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x1009)
+* [0x100A](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x100A)(Manufacturer Software Version): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#0x100A)
 
 
 
@@ -35,6 +37,24 @@ Voici la list des commandes qui peut lui etre adresser:
 |ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
 |----------|--------|--------|---------|------------|
 |0x07|0x0005|||0|
+
+###0x1008
+######Manufacturer Device Name
+|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|----------|--------|--------|---------|------------|
+|0x7|0x0009|||Roboteq|
+
+###0x1009
+######Manufacturer Hardware Version
+|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|----------|--------|--------|---------|------------|
+|0x7|0x0009|||0|
+
+###0x100A
+######Manufacturer Software Version
+|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|----------|--------|--------|---------|------------|
+|0x7|0x0009|||2|
 
 ###0x1018
 ######Identity Object
@@ -58,8 +78,4 @@ Voici la list des commandes qui peut lui etre adresser:
 |---------|----------|--------|--------|---------|------------|
 |0x03|0x7|0x0007|||0xFFFFFFFF|
 
-###0x1008
-######Manufacturer Device Name
-|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|----------|--------|--------|---------|------------|
-|0x7|0x0009|||Roboteq|
+
