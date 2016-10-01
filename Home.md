@@ -2,7 +2,7 @@ Welcome to the WM-CanOpen wiki!
 
 ## Introduction
 Ce projet a pour but de mettre en place la communication CAN grâce a [CanOpen](https://github.com/CANopenNode).
-Elle permettra de réduire le nombre de câble utiliser par diverse module dans S.A.R.A et de simplifier l'interaction entre eux.
+Elle permettra de réduire le nombre de câble utiliser par diverse module dans [S.A.R.A](https://github.com/WalkingMachine/sara_commun/wiki/Home) et de simplifier l'interaction entre eux.
 
 ## Installation:
 1. faire:
