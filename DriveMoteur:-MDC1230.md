@@ -50,96 +50,9 @@ Voici la list des commandes qui peut lui etre adresser:
 ##[ManufacturerObjects](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects)
 * 0x2000: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2000)
 
----
-###0x1000
-######Motor Controller
-|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|----------|--------|--------|---------|------------|
-|0x07|0x0007|||0x000F0191|
 
----
-###0x1001
-######Error register
-|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|----------|--------|--------|---------|------------|
-|0x07|0x0005|||0|
 
----
-###0x1008
-######Manufacturer Device Name
-|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|----------|--------|--------|---------|------------|
-|0x7|0x0009|||Roboteq|
 
----
-###0x1009
-######Manufacturer Hardware Version
-|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|----------|--------|--------|---------|------------|
-|0x7|0x0009|||0|
 
----
-###0x100A
-######Manufacturer Software Version
-|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|----------|--------|--------|---------|------------|
-|0x7|0x0009|||2|
-
----
-###0x1016
-######Consumer Heartbeat Time
-|ObjectType|number of:Sub-Index|
-|----------|-------------------|
-|0x08|5|
-######Number of entries
-|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|---------|----------|--------|--------|---------|------------|
-|0x00|0x7|0x0005|0x1||4|
-######Consumer Heartbeat Time
-|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|---------|----------|--------|--------|---------|------------|
-|0x01|0x7|0x0007|||0|
-######Consumer Heartbeat Time
-|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|---------|----------|--------|--------|---------|------------|
-|0x02|0x7|0x0007|||0|
-######Consumer Heartbeat Time
-|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|---------|----------|--------|--------|---------|------------|
-|0x03|0x7|0x0007|||0|
-######Consumer Heartbeat Time
-|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|---------|----------|--------|--------|---------|------------|
-|0x04|0x7|0x0007|||0|
-
----
-###0x1017
-######Producer Heartbeat Time
-|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|----------|--------|--------|---------|------------|
-|0x7|0x0006|||100|
-
----
-###0x1018
-######Identity Object
-|ObjectType|number of:Sub-Index|
-|----------|-------------------|
-|0x08|4|
-######Number of entries
-|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|---------|----------|--------|--------|---------|------------|
-|0x00|0x7|0x0005|||3|
-######Vendor ID
-|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|---------|----------|--------|--------|---------|------------|
-|0x01|0x7|0x0007|||0|
-######Product code
-|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|---------|----------|--------|--------|---------|------------|
-|0x02|0x7|0x0007|||0xFFFFFFFF|
-######Revision number
-|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
-|---------|----------|--------|--------|---------|------------|
-|0x03|0x7|0x0007|||0xFFFFFFFF|
 
 
