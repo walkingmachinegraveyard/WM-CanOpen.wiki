@@ -16,5 +16,6 @@ cd WM-CanOpen
 ## [Liste des taches en cours](https://github.com/WalkingMachine/WM-CanOpen/projects)
 
 - [ ] Create more wiki pages
+- [ ] [[Transcrire les commande comprise par le MDC1230]]
 - [ ] Program the MDC1230
 - [ ] Use the wiki page to see if the command is valid
