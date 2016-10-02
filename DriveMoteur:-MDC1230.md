@@ -1,11 +1,15 @@
 #Table des matiere
-//a faire
-
+ * [Courte info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#courte-info)
+ * [Installation logiciel](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#installation-logiciel)
+ * [CanOpen](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#canopen)
+  * [Mandatory Objects](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#mandatory-objects)
+  * [Optional Objects](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#optional-objects)
+  * [Manufacturer Objects](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230#manufacturer-objects)
 
 #Courte info
 //a faire
 
-#Instalation logiciel
+#Installation logiciel
 //a faire ici section qui detaille les etape pour.
 
 voir: 
@@ -14,7 +18,7 @@ voir:
 
 #CanOpen
 Voici la list des commandes qui peut lui etre adresser:
-##[MandatoryObjects](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Mandatory-Objects)
+##[Mandatory Objects](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Mandatory-Objects)
 * [0x1000](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1000)(Device type): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Mandatory-Objects#0x1000)
 * [0x1001](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1001)(Error Register): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Mandatory-Objects#0x1001)
 * [0x1018](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x1018)(Identity Object): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Mandatory-Objects#0x1018)
@@ -49,7 +53,7 @@ Voici la list des commandes qui peut lui etre adresser:
 * [0x6403](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x6403): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Optional-Objects#0x6403)
 * [0x6404](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x6404): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Optional-Objects#0x6404)
 
-##[ManufacturerObjects](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects)
+##[Manufacturer Objects](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects)
 
 > tout ce qui est en bas d'ici n’est pas encore implémenter
 * 0x2000: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2000)
