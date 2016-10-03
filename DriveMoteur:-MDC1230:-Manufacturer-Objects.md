@@ -138,3 +138,56 @@
 |ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
 |----------|--------|--------|---------|------------|----------|----------|
 |0x7|0x0005||||Write-Only|1|
+
+---
+###0x200B
+######Cmd_HOME
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x02|Read-Only|0|
+|Cmd_HOME 1|0x01|0x7|0x0005||||Write-Only|1|
+|Cmd_HOME 2|0x02|0x7|0x0005||||Write-Only|1|
+
+---
+###0x200C
+######Cmd_ESTOP
+|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|----------|--------|--------|---------|------------|----------|----------|
+|0x0|0x0005||||Write-Only|1|
+
+---
+###0x200D
+######Cmd_MGO
+|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|----------|--------|--------|---------|------------|----------|----------|
+|0x0|0x0005||||Write-Only|1|
+
+---
+###0x200E
+######Cmd_MSTOP
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x02|Read-Only|0|
+|Cmd_MSTOP 1|0x01|0x7|0x0005||||Write-Only|1|
+|Cmd_MSTOP 2|0x02|0x7|0x0005||||Write-Only|1|
+
+---
+###0x200F
+######Cmd_MPOSREL
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x02|Read-Only|0|
+|Cmd_MPOSREL 1|0x01|0x7|0x0004||||Write-Only|1|
+|Cmd_MPOSREL 2|0x02|0x7|0x0004||||Write-Only|1|
