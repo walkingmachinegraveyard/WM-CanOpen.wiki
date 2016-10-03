@@ -226,8 +226,89 @@
 ######Inhibit Time
 |Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
 |---------|----------|--------|--------|---------|------------|
-|0x01|0x7|0x0006|||10|
+|0x03|0x7|0x0006|||10|
 ######Event Timer
 |Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
 |---------|----------|--------|--------|---------|------------|
-|0x02|0x7|0x0006|||0|
+|0x04|0x7|0x0006|||0|
+
+---
+###0x1801
+######2nd Transmit PDO Communication Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x09|5|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|0x02|0x05|5|
+######COB-ID
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|0x00000001|0xFFFFFFFF|$NODEID+0x280|
+######Transmission Type
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0005|||255|
+######Inhibit Time
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x03|0x7|0x0006|||10|
+######Event Timer
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x04|0x7|0x0006|||0|
+
+---
+###0x1802
+######3nd Transmit PDO Communication Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x09|5|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|0x02|0x05|5|
+######COB-ID
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|0x00000001|0xFFFFFFFF|$NODEID+0x380|
+######Transmission Type
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0005|||255|
+######Inhibit Time
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x03|0x7|0x0006|||10|
+######Event Timer
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x04|0x7|0x0006|||0|
+
+---
+###0x1803
+######3nd Transmit PDO Communication Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x09|5|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|0x02|0x05|5|
+######COB-ID
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|0x00000001|0xFFFFFFFF|$NODEID+0x480|
+######Transmission Type
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0005|||255|
+######Inhibit Time
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x03|0x7|0x0006|||10|
+######Event Timer
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x04|0x7|0x0006|||0|
