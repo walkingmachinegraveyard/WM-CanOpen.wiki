@@ -534,3 +534,261 @@
 |Highest Subindex|0x00|0x7|0x0005|||0x02|Read-Only|0|
 |Qry_FEEDBACK 1|0x01|0x7|0x0004||||Read-Only|1|
 |Qry_FEEDBACK 2|0x02|0x7|0x0004||||Read-Only|1|
+
+---
+###0x2111
+######Qry_STFLAG
+|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|----------|--------|--------|---------|------------|----------|----------|
+|0x7|0x0005||||Read-Only|1|
+
+---
+###0x2112
+######Qry_FLTFLAG
+|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|----------|--------|--------|---------|------------|----------|----------|
+|0x7|0x0005||||Read-Only|1|
+
+---
+###0x2113
+######Qry_DIGOUT
+|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|----------|--------|--------|---------|------------|----------|----------|
+|0x7|0x0005||||Read-Only|1|
+
+---
+###0x2114
+######Qry_LPERR
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x02|Read-Only|1|
+|Qry_LPERR 1|0x01|0x7|0x0004||||Read-Only|1|
+|Qry_LPERR 2|0x02|0x7|0x0004||||Read-Only|1|
+
+---
+###0x2115
+######Qry_BOOL
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|17|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x10|Read-Only|1|
+|Qry_BOOL 1|0x01|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 2|0x02|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 3|0x03|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 4|0x04|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 5|0x05|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 6|0x06|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 7|0x07|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 8|0x08|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 9|0x09|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 10|0x0A|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 11|0x0B|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 12|0x0C|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 13|0x0D|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 14|0x0E|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 15|0x0F|0x7|0x0004||||Read-Only|1|
+|Qry_BOOL 16|0x10|0x7|0x0004||||Read-Only|1|
+
+---
+###0x2116
+######Qry_CMDSER
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x02|Read-Only|0|
+|Qry_CMDSER 1|0x01|0x7|0x0004||||Read-Only|1|
+|Qry_CMDSER 2|0x02|0x7|0x0004||||Read-Only|1|
+
+---
+###0x2117
+######Qry_CMDANA
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x02|Read-Only|0|
+|Qry_CMDANA 1|0x01|0x7|0x0004||||Read-Only|1|
+|Qry_CMDANA 2|0x02|0x7|0x0004||||Read-Only|1|
+
+---
+###0x2118
+######Qry_CMDPLS
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x02|Read-Only|0|
+|Qry_CMDPLS 1|0x01|0x7|0x0004||||Read-Only|1|
+|Qry_CMDPLS 2|0x02|0x7|0x0004||||Read-Only|1|
+
+---
+###0x2119
+######Qry_TIME
+|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|----------|--------|--------|---------|------------|----------|----------|
+|0x7|0x0007||||Read-Only|1|
+
+---
+###0x211A
+######Qry_SPEKTRUM
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|8|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x07|Read-Only|1|
+|Qry_SPEKTRUM 1|0x01|0x7|0x0006||||Read-Only|1|
+|Qry_SPEKTRUM 2|0x02|0x7|0x0006||||Read-Only|1|
+|Qry_SPEKTRUM 3|0x03|0x7|0x0006||||Read-Only|1|
+|Qry_SPEKTRUM 4|0x04|0x7|0x0006||||Read-Only|1|
+|Qry_SPEKTRUM 5|0x05|0x7|0x0006||||Read-Only|1|
+|Qry_SPEKTRUM 6|0x06|0x7|0x0006||||Read-Only|1|
+|Qry_SPEKTRUM 7|0x07|0x7|0x0006||||Read-Only|1|
+|Qry_SPEKTRUM 8|0x08|0x7|0x0006||||Read-Only|1|
+
+---
+###0x211B
+######Qry_REACHED
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x02|Read-Only|0|
+|Qry_REACHED 1|0x01|0x7|0x0004||||Read-Only|1|
+|Qry_REACHED 2|0x02|0x7|0x0004||||Read-Only|1|
+
+---
+###0x211C
+######Qry_MEMS
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|4|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x03|Read-Only|0|
+|Qry_MEMS 1|0x01|0x7|0x0004||||Read-Only|1|
+|Qry_MEMS 2|0x02|0x7|0x0004||||Read-Only|1|
+|Qry_MEMS 2|0x02|0x7|0x0004||||Read-Only|1|
+
+---
+###0x211D
+######Qry_MGDET
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|4|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x03|Read-Only|0|
+|Qry_MGDET 1|0x01|0x7|0x0004||||Read-Write|1|
+|Qry_MGDET 2|0x02|0x7|0x0004||||Read-Write|1|
+|Qry_MGDET 2|0x02|0x7|0x0004||||Read-Write|1|
+
+---
+###0x211E
+######Qry_MGTRACK
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|10|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x09|Read-Only|0|
+|Qry_MGTRACK 1|0x01|0x7|0x0003||||Read-Write|0|
+|Qry_MGTRACK 2|0x02|0x7|0x0003||||Read-Write|0|
+|Qry_MGTRACK 3|0x03|0x7|0x0003||||Read-Write|0|
+|Qry_MGTRACK 4|0x04|0x7|0x0003||||Read-Write|0|
+|Qry_MGTRACK 5|0x05|0x7|0x0003||||Read-Write|0|
+|Qry_MGTRACK 6|0x06|0x7|0x0003||||Read-Write|0|
+|Qry_MGTRACK 7|0x07|0x7|0x0003||||Read-Write|0|
+|Qry_MGTRACK 8|0x08|0x7|0x0003||||Read-Write|0|
+|Qry_MGTRACK 9|0x09|0x7|0x0003||||Read-Write|0|
+
+---
+###0x211F
+######Qry_MGMRKR
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|7|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x06|Read-Only|0|
+|Qry_MGMRKR 1|0x01|0x7|0x0005||||Read-Write|0|
+|Qry_MGMRKR 2|0x02|0x7|0x0005||||Read-Write|0|
+|Qry_MGMRKR 3|0x03|0x7|0x0005||||Read-Write|0|
+|Qry_MGMRKR 4|0x04|0x7|0x0005||||Read-Write|0|
+|Qry_MGMRKR 5|0x05|0x7|0x0005||||Read-Write|0|
+|Qry_MGMRKR 6|0x06|0x7|0x0005||||Read-Write|0|
+
+---
+###0x2120
+######Qry_MGSTATUS
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|4|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x03|Read-Only|0|
+|Qry_MGSTATUS 1|0x01|0x7|0x0006||||Read-Write|1|
+|Qry_MGSTATUS 2|0x02|0x7|0x0006||||Read-Write|1|
+|Qry_MGSTATUS 2|0x03|0x7|0x0006||||Read-Write|1|
+
+---
+###0x2121
+######Qry_MGGYRO
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|4|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x03|Read-Only|0|
+|Qry_MGGYRO 1|0x01|0x7|0x0003||||Read-Only|1|
+|Qry_MGGYRO 2|0x02|0x7|0x0003||||Read-Only|1|
+|Qry_MGGYRO 2|0x03|0x7|0x0003||||Read-Only|1|
+
+---
+###0x2122
+######Qry_MOTFLAGS
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x02|Read-Only|0|
+|Qry_MOTFLAGS 1|0x01|0x7|0x0007||||Read-Write|0|
+|Qry_MOTFLAGS 2|0x02|0x7|0x0007||||Read-Write|0|
+
+---
+###0x2123
+######Qry_HSENSE
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Sub-Index
+|ParameterName|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|AccessType|PDOMapping|
+|-------------|---------|----------|--------|--------|---------|------------|----------|----------|
+|Highest Subindex|0x00|0x7|0x0005|||0x02|Read-Only|0|
+|Qry_HSENSE 1|0x01|0x7|0x0005||||Read-Write|0|
+|Qry_HSENSE 2|0x02|0x7|0x0005||||Read-Write|0|
