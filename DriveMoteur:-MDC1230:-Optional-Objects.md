@@ -204,3 +204,30 @@
 |Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
 |---------|----------|--------|--------|---------|------------|
 |0x02|0x7|0x0007|||0x20050820|
+
+---
+###0x1800
+######1st Transmit PDO Communication Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x09|5|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|0x02|0x05|2|
+######COB-ID
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|0x00000001|0xFFFFFFFF|$NODEID+0x180|
+######Transmission Type
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0005|||255|
+######Inhibit Time
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0006|||10|
+######Event Timer
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0006|||0|
