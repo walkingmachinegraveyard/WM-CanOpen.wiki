@@ -288,7 +288,7 @@
 
 ---
 ###0x1803
-######3nd Transmit PDO Communication Parameter
+######4nd Transmit PDO Communication Parameter
 |ObjectType|number of:Sub-Index|
 |----------|-------------------|
 |0x09|5|
@@ -312,3 +312,79 @@
 |Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
 |---------|----------|--------|--------|---------|------------|
 |0x04|0x7|0x0006|||0|
+
+---
+###0x1A00
+######1st Transmit PDO Mapping Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|||2|
+######PDO Mapping Entry - Qry_VAR 9
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|||0x21060920|
+######PDO Mapping Entry - Qry_VAR 10
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0007|||0x21060A20|
+
+---
+###0x1A01
+######2st Transmit PDO Mapping Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|||2|
+######PDO Mapping Entry - Qry_VAR 11
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|||0x21060B20|
+######PDO Mapping Entry - Qry_VAR 12
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0007|||0x21060C20|
+
+---
+###0x1A02
+######3st Transmit PDO Mapping Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|||2|
+######PDO Mapping Entry - Qry_VAR 13
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|||0x21060D20|
+######PDO Mapping Entry - Qry_VAR 14
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0007|||0x21060E20|
+
+---
+###0x1A03
+######4st Transmit PDO Mapping Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|||2|
+######PDO Mapping Entry - Qry_VAR 15
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|||0x21060F20|
+######PDO Mapping Entry - Qry_VAR 16
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0007|||0x21061020|
