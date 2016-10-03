@@ -93,8 +93,6 @@ Voici la list des commandes qui peut lui etre adresser:
 * 0x210E: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x210E)
 * 0x210F: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x210F)
 * 0x2110: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2110)
-
-> tout ce qui est en bas d'ici n’est pas encore implémenter
 * 0x2111: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2111)
 * 0x2112: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2112)
 * 0x2113: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2113)
@@ -110,7 +108,7 @@ Voici la list des commandes qui peut lui etre adresser:
 * 0x211D: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x211D)
 * 0x211E: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x211E)
 * 0x211F: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x211F)
-* 0x2210: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2210)
-* 0x2211: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2211)
-* 0x2212: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2212)
-* 0x2213: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2213)
+* 0x2120: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2120)
+* 0x2121: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2121)
+* 0x2122: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2122)
+* 0x2123: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2123)
