@@ -68,8 +68,6 @@ Voici la list des commandes qui peut lui etre adresser:
 * 0x200D: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x200D)
 * 0x200E: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x200E)
 * 0x200F: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x200F)
-
-> tout ce qui est en bas d'ici n’est pas encore implémenter
 * 0x2010: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2010)
 * 0x2011: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2011)
 * 0x2012: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2012)
@@ -95,6 +93,8 @@ Voici la list des commandes qui peut lui etre adresser:
 * 0x210E: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x210E)
 * 0x210F: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x210F)
 * 0x2110: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2110)
+
+> tout ce qui est en bas d'ici n’est pas encore implémenter
 * 0x2111: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2111)
 * 0x2112: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2112)
 * 0x2113: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2113)
