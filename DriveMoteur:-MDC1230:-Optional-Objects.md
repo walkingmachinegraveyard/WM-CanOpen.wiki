@@ -388,3 +388,230 @@
 |Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
 |---------|----------|--------|--------|---------|------------|
 |0x02|0x7|0x0007|||0x21061020|
+
+---
+###0x6400
+######Digital Input
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|16|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|||15|
+######Digital Input 1
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0001||||
+######Digital Input 2
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0001||||
+######Digital Input 3
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x03|0x7|0x0001||||
+######Digital Input 4
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x04|0x7|0x0001||||
+######Digital Input 5
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x05|0x7|0x0001||||
+######Digital Input 6
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x06|0x7|0x0001||||
+######Digital Input 7
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x07|0x7|0x0001||||
+######Digital Input 8
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x08|0x7|0x0001||||
+######Digital Input 9
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x09|0x7|0x0001||||
+######Digital Input 10
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x0A|0x7|0x0001||||
+######Digital Input 11
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x0B|0x7|0x0001||||
+######Digital Input 12
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x0C|0x7|0x0001||||
+######Digital Input 13
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x0D|0x7|0x0001||||
+######Digital Input 14
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x0E|0x7|0x0001||||
+######Digital Input 15
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x0F|0x7|0x0001||||
+
+---
+###0x6401
+######Qry_ANAIN
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|9|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|||8|
+######Analog Input 1
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0003||||
+######Analog Input 2
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0003||||
+######Analog Input 3
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x03|0x7|0x0003||||
+######Analog Input 4
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x04|0x7|0x0003||||
+######Analog Input 5
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x05|0x7|0x0003||||
+######Analog Input 6
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x06|0x7|0x0003||||
+######Analog Input 7
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x07|0x7|0x0003||||
+######Analog Input 8
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x08|0x7|0x0003||||
+
+---
+###0x6402
+######Qry_ANAINC
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|9|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|||8|
+######Analog Input 1
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0003||||
+######Analog Input 2
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0003||||
+######Analog Input 3
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x03|0x7|0x0003||||
+######Analog Input 4
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x04|0x7|0x0003||||
+######Analog Input 5
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x05|0x7|0x0003||||
+######Analog Input 6
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x06|0x7|0x0003||||
+######Analog Input 7
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x07|0x7|0x0003||||
+######Analog Input 8
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x08|0x7|0x0003||||
+
+---
+###0x6403
+######Qry_PLSIN
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|7|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|||6|
+######Pulse Input 1
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0006||||
+######Pulse Input 2
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0006||||
+######Pulse Input 3
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x03|0x7|0x0006||||
+######Pulse Input 4
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x04|0x7|0x0006||||
+######Pulse Input 5
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x05|0x7|0x0006||||
+######Pulse Input 6
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x06|0x7|0x0006||||
+
+---
+###0x6404
+######Qry_PLSINC
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|7|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|||6|
+######Pulse Input 1
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0003||||
+######Pulse Input 2
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0003||||
+######Pulse Input 3
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x03|0x7|0x0003||||
+######Pulse Input 4
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x04|0x7|0x0003||||
+######Pulse Input 5
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x05|0x7|0x0003||||
+######Pulse Input 6
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x06|0x7|0x0003||||
