@@ -52,3 +52,155 @@
 |ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
 |----------|--------|--------|---------|------------|
 |0x7|0x0006|||100|
+
+---
+###0x1400
+######1st Receive PDO Communication Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x09|3|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|0x02|0x05|2|
+######COB-ID
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|0x00000001|0xFFFFFFFF|$NODEID+0x200|
+######Transmission Type
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0005|||255|
+
+---
+###0x1401
+######2nd Receive PDO Communication Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x09|3|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|0x02|0x05|2|
+######COB-ID
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|0x00000001|0xFFFFFFFF|$NODEID+0x300|
+######Transmission Type
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0005|||255|
+
+---
+###0x1402
+######3rd Receive PDO Communication Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x09|3|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|0x02|0x05|2|
+######COB-ID
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|0x00000001|0xFFFFFFFF|$NODEID+0x400|
+######Transmission Type
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0005|||255|
+
+---
+###0x1403
+######4st Receive PDO Communication Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x09|3|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|0x02|0x05|2|
+######COB-ID
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|0x00000001|0xFFFFFFFF|$NODEID+0x500|
+######Transmission Type
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0005|||255|
+
+---
+###0x1600
+######1st Receive PDO Mapping Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|||2|
+######PDO Mapping Entry - Cmd_VAR 1
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|||0x20050120|
+######PDO Mapping Entry - Cmd_VAR 2
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0007|||0x20050220|
+
+---
+###0x1601
+######2nd Receive PDO Mapping Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|||2|
+######PDO Mapping Entry - Cmd_VAR 3
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|||0x20050320|
+######PDO Mapping Entry - Cmd_VAR 4
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0007|||0x20050420|
+
+---
+###0x1602
+######3nd Receive PDO Mapping Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|||2|
+######PDO Mapping Entry - Cmd_VAR 5
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|||0x20050520|
+######PDO Mapping Entry - Cmd_VAR 6
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0007|||0x20050620|
+
+---
+###0x1603
+######4nd Receive PDO Mapping Parameter
+|ObjectType|number of:Sub-Index|
+|----------|-------------------|
+|0x08|3|
+######Number of entries
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x00|0x7|0x0005|||2|
+######PDO Mapping Entry - Cmd_VAR 7
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x01|0x7|0x0007|||0x20050720|
+######PDO Mapping Entry - Cmd_VAR 8
+|Sub-Index|ObjectType|DataType|LowLimit|HighLimit|DefaultValue|
+|---------|----------|--------|--------|---------|------------|
+|0x02|0x7|0x0007|||0x20050820|
