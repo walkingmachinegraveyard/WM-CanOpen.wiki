@@ -52,8 +52,6 @@ Voici la list des commandes qui peut lui etre adresser:
 * [0x6404](https://github.com/WalkingMachine/WM-CanOpen/wiki/Object-Dictionary#0x6404): [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Optional-Objects#0x6404)
 
 ##[Manufacturer Objects](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects)
-
-> tout ce qui est en bas d'ici n’est pas encore implémenter
 * 0x2000: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2000)
 * 0x2001: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2001)
 * 0x2002: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2002)
@@ -65,6 +63,8 @@ Voici la list des commandes qui peut lui etre adresser:
 * 0x2008: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2008)
 * 0x2009: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x2009)
 * 0x200A: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x200A)
+
+> tout ce qui est en bas d'ici n’est pas encore implémenter
 * 0x200B: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x200B)
 * 0x200C: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x200C)
 * 0x200D: [voir valeur info](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230:-Manufacturer-Objects#0x200D)
