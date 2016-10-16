@@ -12,6 +12,13 @@ cd WM-CanOpen
 ```
 2. Suivre le tutoriel dans [linux-CanOpen](https://github.com/WalkingMachine/WM-CanOpen/tree/master/linux-CanOpen): (Au besoin)
 
+## Autre lien
+* [CAN_Bus](http://elinux.org/CAN_Bus)
+* [linux_socketcan_can_bus_manual](http://ftp.icpdas.com/pub/cd/fieldbus_cd/can/pci/pcm_piso-can_series/driver/linux_can_driver/socketcan/linux_socketcan_can_bus_manual.pdf)
+* [Sitara_AM35x_CAN_(HECC)_Linux_Driver](http://processors.wiki.ti.com/index.php/Sitara_AM35x_CAN_(HECC)_Linux_Driver)
+* [driver_level2_sokcetcan](http://www.vscp.org/wiki/doku.php/howto/driver_level2_sokcetcan)
+* [linux_can_socketcan](http://www.fischl.de/usbtin/linux_can_socketcan/)
+* [CAN_bus](https://en.wikipedia.org/wiki/CAN_bus)
 
 ## [Liste des taches en cours](https://github.com/WalkingMachine/WM-CanOpen/projects)
 
