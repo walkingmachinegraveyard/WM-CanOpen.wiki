@@ -28,3 +28,8 @@ cd WM-CanOpen
 - [X] [[Transcrire les commande comprise par le MDC1230]]
 - [X] Program the MDC1230
 - [ ] Use the wiki page to see if the command is valid
+
+## Setup Hardware
+kvaser(+120ohm) --> bob15_modified(+ 120ohm) --> MDC1230
+
+> Insert here the rest of the instruction.
