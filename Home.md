@@ -6,10 +6,11 @@ Elle permettra de réduire le nombre de câble utiliser par diverse module dans 
 
 ## Installation:
 1. faire:
-```
-git clone https://github.com/WalkingMachine/WM-CanOpen.git
-cd WM-CanOpen
-```
+
+ ```
+ git clone https://github.com/WalkingMachine/WM-CanOpen.git
+ cd WM-CanOpen
+ ```
 2. Suivre le tutoriel dans [linux-CanOpen](https://github.com/WalkingMachine/WM-CanOpen/tree/master/linux-CanOpen): (Au besoin)
 
 3. Installé can-utilis
