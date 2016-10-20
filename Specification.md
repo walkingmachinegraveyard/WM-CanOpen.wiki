@@ -2,10 +2,10 @@
 Utilise les norme CiA301, voir http://www.can-cia.org/ 
 
 ## Physic
-Le Pc est connecter a [Kvaser USBcan II HS/LS](Specification#kvaser-usbcan-ii-hsls)
+Le Pc est connecter a [Kvaser USBcan II HS/HS](Specification#kvaser-usbcan-ii-hshs)
 
 ## Part
-##### [Kvaser USBcan II HS/LS](https://www.kvaser.com/product/kvaser-usb-hs-ii-hsls/)
+##### [Kvaser USBcan II HS/HS](https://www.kvaser.com/product/kvaser-usbcan-ii-hshs/)
  * [Datasheet for pinout](http://www.kvaser.com/software/7330130980563/V8_2_0/UG_98056_usbcan2_userguide.pdf)
 
 ##### [MDC1230](https://github.com/WalkingMachine/WM-CanOpen/wiki/DriveMoteur:-MDC1230)
