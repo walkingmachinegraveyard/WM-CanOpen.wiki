@@ -12,8 +12,9 @@ cd WM-CanOpen
 ```
 2. Suivre le tutoriel dans [linux-CanOpen](https://github.com/WalkingMachine/WM-CanOpen/tree/master/linux-CanOpen): (Au besoin)
 
-3. Instalé can-utilis
-http://elinux.org/Can-utils
+3. Installé can-utilis
+voir: http://elinux.org/Can-utils
+
 ## Autre lien
 * [CAN_Bus](http://elinux.org/CAN_Bus)
 * [linux_socketcan_can_bus_manual](http://ftp.icpdas.com/pub/cd/fieldbus_cd/can/pci/pcm_piso-can_series/driver/linux_can_driver/socketcan/linux_socketcan_can_bus_manual.pdf)
