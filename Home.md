@@ -16,6 +16,11 @@ Elle permettra de réduire le nombre de câble utiliser par diverse module dans 
 3. Installé can-utilis
 voir: http://elinux.org/Can-utils
 
+4. Télécharger le Kvaser SKD
+voir: https://www.kvaser.com/product/kvaser-usbcan-ii-hshs/
+
+5. Décompresser le et suivre le README pour l'instalation
+
 ## Autre lien
 * [CAN_Bus](http://elinux.org/CAN_Bus)
 * [linux_socketcan_can_bus_manual](http://ftp.icpdas.com/pub/cd/fieldbus_cd/can/pci/pcm_piso-can_series/driver/linux_can_driver/socketcan/linux_socketcan_can_bus_manual.pdf)
