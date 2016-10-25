@@ -46,3 +46,5 @@ voir: https://www.kvaser.com/product/kvaser-usbcan-ii-hshs/
 kvaser(+120ohm) --> bob15_modified(+ 120ohm) --> MDC1230
 
 > Insert here the rest of the instruction.
+
+> Lien dun projet utilisant un conecteur rs232/can: http://www.learningaboutelectronics.com/Articles/MCP2551-CAN-transceiver-circuit.php
