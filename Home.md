@@ -48,3 +48,17 @@ kvaser(+120ohm) --> bob15_modified(+ 120ohm) --> MDC1230
 > Insert here the rest of the instruction.
 
 > Lien dun projet utilisant un conecteur rs232/can: http://www.learningaboutelectronics.com/Articles/MCP2551-CAN-transceiver-circuit.php
+
+## Instalation de socket-can
+> en construction
+> Tutoriel adapter a partir du site:http://elinux.org/Can-utils
+
+`git clone https://github.com/linux-can/can-utils.git`
+`cd can-utils`
+`./autogen.sh`
+Si la commande echoue faite la suivante et reesayer.
+`sudo apt-get install dh-autoreconf`
+
+`./configure`
+`make`
+`sudo make install`
