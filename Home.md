@@ -29,6 +29,7 @@ voir: https://www.kvaser.com/product/kvaser-usbcan-ii-hshs/
 
 * [CAN_bus](https://en.wikipedia.org/wiki/CAN_bus)
 * [usbtin](http://www.fischl.de/usbtin/)
+* http://www.fischl.de/usbtin/linux_can_socketcan/
 
 #Instalation
 * [driver_level2_sokcetcan](http://www.vscp.org/wiki/doku.php/howto/driver_level2_sokcetcan)
